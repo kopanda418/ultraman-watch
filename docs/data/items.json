@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T08:39:22.679Z",
-  "batchId": "2026-11-28T08:39:22.679Z",
-  "newCount": 12,
+  "generatedAt": "2026-11-29T08:11:48.733Z",
+  "batchId": "2026-11-29T08:11:48.733Z",
+  "newCount": 0,
   "items": [
     {
       "id": "4b275ba953981a17",
@@ -554,27 +554,6 @@
       "batch": "2026-09-09T05:37:05.778Z"
     },
     {
-      "id": "8e8059115d92af01",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTajJhVWVrbXZUUmFxa29nblVrTHJyM1VTU0JiY09IWUpxSENqUmhUeEFzekg3TlJaakxfdzl2dkNXMzlfRGNGQjNoRTNpWjBJbHc?oc=5",
-      "title": "ウルトラマン パスタ食堂 ウルスパ｜レッツエンジョイ東京 - レッツエンジョイ東京",
-      "summary": "ウルトラマン パスタ食堂 ウルスパ｜レッツエンジョイ東京 レッツエンジョイ東京",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "enjoytokyo.jp",
-      "publishedAt": "2026-08-31T07:00:00.000Z",
-      "eventDate": null,
-      "eventEndDate": null,
-      "prefectures": [
-        "東京"
-      ],
-      "isKanto": true,
-      "titleKey": "ウルトラマンパスタ食堂ウルスパレッツエンジョイ東京レッツエンジョイ東京",
-      "altKey": "57dd5dcdd2304fc5",
-      "firstSeen": "2026-09-04T05:22:15.282Z",
-      "batch": "2026-09-04T05:22:15.282Z"
-    },
-    {
       "id": "54596ca88ed13266",
       "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPMzNESmJRbW43LXY5VllzS1dCZ2pzcmJZSDhrZGJzUVVHd0haLUdOUlBZdmNnREczN1ROb01qXzR0Qk9FOEZqcko4MnR6d3ByTWtsZ2dxRXVmM25GWUdKNEQ2Z3hsTzBWbHEzc3E3aTBPSXFfeExvQ0tqdHhIdlM4WHZRV0V2aEw2Y3Y3anM2eXV4NWtRMEJjRjZKdVJwMEI3MlZaMDRPb090azE0M2hISVozSF9VeEF2ZG9TLUV1WTdTZ1BvU3hwam1VclZXV2pNdjZ6akdRa2tvWnRFNTRGQV9NT3RJRm9WV2xxZGJWcTRZYmNNM21scmxremk1ZGw4enl2eG9PSlotREtMNE9aUjFERC04bFZHSnk2MTlDdmk5THFhVllxSi13b0I1RjFPblRxUjh1aENhQ2hveERJdDhFQ3NMOURETFl1MjdR?oc=5",
       "title": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) - mazasse.com",
@@ -611,25 +590,6 @@
       "altKey": "0f13951f6fbfada6",
       "firstSeen": "2026-08-22T02:11:06.709Z",
       "batch": "2026-08-22T02:11:06.709Z"
-    },
-    {
-      "id": "dad2c5e0c46217e9",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPVUFad3praFB2RjFmbEpVOG1GUUZhb2hVajhwdmoyM0tNWmQtQ29BSlpXZThzbHk5bk1XOFlPMER4MlU1QzJ5UWtjWGNoYTVGZ2ZTQndYNE9mOUN3bHpBT0U0bDRRZy14X0ZJc0o5TW9CMzVRRS1WZy1RNUZnVGQ0LUxYM0lKd1h6SmF2N0FDeTdONG9fbUNTWnAyenhJRFZoRVZFZmd3TmlnSUVfLXNSRkdvSTVCZXNNak04SWpMS2dIZDczWURIblBCVUM3YkxCOE0tMkZHendEbFZOWmltWjdVUUp1T2tHd05nSkFwTXZjUWhfd0dmZEdGdHZvYmZpYzM5eXhjNEFyWE5TY0Z0X3lmZHBVRks1UWVyY3EtWFAyQk1hVEoxaHhIQXo2c0lMTVM4Rm1jby0xRG9hNlJsaGZGREZnWkdtRVBsWmJ3?oc=5",
-      "title": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) - まざっせプラザ",
-      "summary": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) まざっせプラザ",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "mazasse.com",
-      "publishedAt": "2026-07-18T08:30:09.000Z",
-      "eventDate": "2027-07-17",
-      "eventEndDate": "2028-11-30",
-      "prefectures": [],
-      "isKanto": false,
-      "titleKey": "大冒険ウルトラマンarスタンプラリーinふくしま◆まざっせプラザ",
-      "altKey": "984a6ff32dd00c57",
-      "firstSeen": "2026-08-21T02:20:08.074Z",
-      "batch": "2026-08-21T02:20:08.074Z"
     },
     {
       "id": "4da6f38532b3948c",
@@ -1255,26 +1215,6 @@
       "batch": "2026-11-10T07:56:14.760Z"
     },
     {
-      "id": "5dc4eac270ab380f",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE45YmdNZHVVdlpnbEJodmtEdFJYTE9OelBsNnBja2dWc2lqeDNMZlp1R1pQRWdPelIydERldVBublFqd1E5?oc=5",
-      "title": "「ウルトラヒーローズ THE LIVE ～紡ぎ続ける物語～」大阪公演2026年11月28日(土)開催決定！ – ウルトラマン・円谷プロ公式 - 円谷プロ公式サイト",
-      "summary": "「ウルトラヒーローズ THE LIVE ～紡ぎ続ける物語～」大阪公演2026年11月28日(土)開催決定！ – ウルトラマン・円谷プロ公式 円谷プロ公式サイト",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publishedAt": "2026-06-19T07:00:00.000Z",
-      "eventDate": "2026-11-28",
-      "prefectures": [
-        "大阪"
-      ],
-      "isKanto": false,
-      "titleKey": "ウルトラヒーローズthelive紡ぎ続ける物語大阪公演ウルトラマン円谷プロ公式円谷プロ公式サイト",
-      "altKey": "e0027a554791a7d8",
-      "firstSeen": "2026-08-03T06:54:53.151Z",
-      "batch": "2026-08-03",
-      "eventEndDate": null
-    },
-    {
       "id": "70b5d920d5ed4430",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxYnNGT0dneFl5M2NMbmhSY05PR3V5UU9qS0tuWHgwS09qQUVGRXlVVEtPTUFYRm5nZndrSHNybEpyQnQz?oc=5",
       "title": "ウルトラマンティガ 30周年記念写真展「BEYOND THE LIGHT」全国のソニーストアで巡回開催！大阪で10月31日(土)よりスタート！写真集11月27日(金)から発売 - 円谷プロ公式サイト",
@@ -1332,6 +1272,25 @@
       "altKey": "ae21bf246fba5cb3",
       "firstSeen": "2026-08-27T10:48:21.180Z",
       "batch": "2026-08-27T10:48:21.180Z"
+    },
+    {
+      "id": "dad2c5e0c46217e9",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPVUFad3praFB2RjFmbEpVOG1GUUZhb2hVajhwdmoyM0tNWmQtQ29BSlpXZThzbHk5bk1XOFlPMER4MlU1QzJ5UWtjWGNoYTVGZ2ZTQndYNE9mOUN3bHpBT0U0bDRRZy14X0ZJc0o5TW9CMzVRRS1WZy1RNUZnVGQ0LUxYM0lKd1h6SmF2N0FDeTdONG9fbUNTWnAyenhJRFZoRVZFZmd3TmlnSUVfLXNSRkdvSTVCZXNNak04SWpMS2dIZDczWURIblBCVUM3YkxCOE0tMkZHendEbFZOWmltWjdVUUp1T2tHd05nSkFwTXZjUWhfd0dmZEdGdHZvYmZpYzM5eXhjNEFyWE5TY0Z0X3lmZHBVRks1UWVyY3EtWFAyQk1hVEoxaHhIQXo2c0lMTVM4Rm1jby0xRG9hNlJsaGZGREZnWkdtRVBsWmJ3?oc=5",
+      "title": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) - まざっせプラザ",
+      "summary": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) まざっせプラザ",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "mazasse.com",
+      "publishedAt": "2026-07-18T08:30:09.000Z",
+      "eventDate": "2026-07-17",
+      "eventEndDate": "2027-11-30",
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "大冒険ウルトラマンarスタンプラリーinふくしま◆まざっせプラザ",
+      "altKey": "984a6ff32dd00c57",
+      "firstSeen": "2026-08-21T02:20:08.074Z",
+      "batch": "2026-08-21T02:20:08.074Z"
     },
     {
       "id": "0783679649f3cbd2",
