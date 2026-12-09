@@ -12,6 +12,22 @@ const supabase =
 
 const $ = (sel) => document.querySelector(sel);
 
+// Supabase は1回の問い合わせで最大 1000 行しか返さない（それ以上は黙って切られる）。
+// アーカイブが 1000 件を超えたとき、古い分が「未アーカイブ」に見えて一覧に戻り、
+// もう一度アーカイブしようとして失敗していた。表を読むときは必ずこれを通して全件読む。
+// build は呼ぶたびに新しい問い合わせを作る関数。並び順は一意になるよう id も添えること
+// （順番が揺れると、ページの継ぎ目で行が抜けたり重なったりする）。
+const PAGE_ROWS = 1000;
+async function selectAll(build) {
+  const rows = [];
+  for (let from = 0; ; from += PAGE_ROWS) {
+    const { data, error } = await build().range(from, from + PAGE_ROWS - 1);
+    if (error) return { data: null, error };
+    rows.push(...data);
+    if (data.length < PAGE_ROWS) return { data: rows, error: null };
+  }
+}
+
 // ── ピック・アーカイブの保存 ────────────────────────────
 // 正は Supabase。IndexedDB は圏外でも見られるようにするための控えです。
 // 2つは「誰がいつ」の列名が違うだけで中身は同じなので、置き場所として同じに扱う。
@@ -104,7 +120,9 @@ async function fetchComments() {
     commentsByItem = groupComments(await cached('comments'));
     return;
   }
-  const { data, error } = await supabase.from('comments').select('*');
+  const { data, error } = await selectAll(() =>
+    supabase.from('comments').select('*').order('id'),
+  );
   if (error) {
     console.warn(error.message);
     commentsByItem = groupComments(await cached('comments')); // 読めなければ控えを出す
@@ -218,7 +236,9 @@ let dateEdits = new Map(); // id → { eventDate, eventEndDate }
 
 async function fetchDateEdits() {
   if (!supabase || !session) return;
-  const { data, error } = await supabase.from('event_dates').select('*');
+  const { data, error } = await selectAll(() =>
+    supabase.from('event_dates').select('*').order('id'),
+  );
   if (error) {
     console.warn(error.message);
     return; // 読めなければ自動の値のまま出す
@@ -416,10 +436,13 @@ const displayName = () => localStorage.getItem('display-name') || session?.user?
 async function fetchShelf(name) {
   const shelf = SHELVES[name];
   if (!supabase || !session) return { rows: await cached(name), offline: true };
-  const { data, error } = await supabase
-    .from(shelf.table)
-    .select('*')
-    .order(shelf.at, { ascending: false });
+  const { data, error } = await selectAll(() =>
+    supabase
+      .from(shelf.table)
+      .select('*')
+      .order(shelf.at, { ascending: false })
+      .order('id'),
+  );
   if (error) {
     console.warn(error.message);
     return { rows: await cached(name), offline: true };
@@ -431,7 +454,12 @@ async function fetchShelf(name) {
 
 async function addTo(name, item) {
   const shelf = SHELVES[name];
-  const { error } = await supabase.from(shelf.table).upsert(toRow(shelf, item, displayName()));
+  // 既に入っている記事なら何もしない（ignoreDuplicates）。上書きにすると「更新」の
+  // 権限が要るが、picks / archives には更新を許すポリシーを置いていないので失敗する。
+  // 二度押しや、相手が先に入れていた場合でもエラーにしないための指定。
+  const { error } = await supabase
+    .from(shelf.table)
+    .upsert(toRow(shelf, item, displayName()), { ignoreDuplicates: true });
   if (error) throw new Error(error.message);
 }
 
@@ -739,14 +767,17 @@ function card(item) {
   // ピックとアーカイブは押したあとの処理が同じなので、まとめて面倒を見る。
   const bind = (sel, name, ids, label) =>
     el.querySelector(sel).addEventListener('click', async (e) => {
-      e.target.disabled = true;
+      // e.target だと中の絵や文字を指すことがあり、ボタンが押せないままにならない。
+      // 押している最中に二度押しされないよう、ボタンそのもの（currentTarget）を止める。
+      const button = e.currentTarget;
+      button.disabled = true;
       try {
         if (ids.has(item.id)) await removeFrom(name, item.id);
         else await addTo(name, item);
         await render();
       } catch (err) {
         $('#sync-state').textContent = `${label}を保存できませんでした: ${err.message}`;
-        e.target.disabled = false;
+        button.disabled = false;
       }
     });
 

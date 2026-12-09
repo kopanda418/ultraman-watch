@@ -312,12 +312,24 @@ const SUPABASE_URL = process.env.SUPABASE_URL ?? 'https://ijtywsqdudtqfkliwigo.s
 const SUPABASE_ANON_KEY =
   process.env.SUPABASE_ANON_KEY ?? 'sb_publishable_IXW1ziW7LmN46R8YZznXmw_bY_4Jd6O';
 
+// Supabase は1回に最大 1000 行しか返さないので、1000 行ずつ最後まで読む。
+// 1回で済ませていた頃は、アーカイブが 1000 件を超えた分を取りこぼしていた。
+// 継ぎ目で行が抜けないよう、id で並びを固定してから区切る。
+const PAGE_ROWS = 1000;
 const supabaseGet = async (view, select) => {
-  const res = await fetch(`${SUPABASE_URL}/rest/v1/${view}?select=${select}`, {
-    headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}` },
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return res.json();
+  const rows = [];
+  for (let offset = 0; ; offset += PAGE_ROWS) {
+    const url =
+      `${SUPABASE_URL}/rest/v1/${view}?select=${select}&order=id` +
+      `&limit=${PAGE_ROWS}&offset=${offset}`;
+    const res = await fetch(url, {
+      headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}` },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const page = await res.json();
+    rows.push(...page);
+    if (page.length < PAGE_ROWS) return rows;
+  }
 };
 
 async function fetchArchivedIds() {
