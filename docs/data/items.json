@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T12:00:52.652Z",
-  "batchId": "2026-12-16T12:00:52.652Z",
-  "newCount": 12,
+  "generatedAt": "2026-12-17T06:48:56.108Z",
+  "batchId": "2026-12-17T06:48:56.108Z",
+  "newCount": 4,
   "items": [
     {
       "id": "4b275ba953981a17",
@@ -108,27 +108,6 @@
       "altKey": "2037e3d1ca3ce395",
       "firstSeen": "2026-12-05T08:39:48.108Z",
       "batch": "2026-12-05T08:39:48.108Z"
-    },
-    {
-      "id": "97c28b486d2c4b77",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xTHYxLS1hb2dkeVJwNkdocGIwUmptSzd4X1k5VU80VXlhVnZrNFRNczdMcVMzYjZHUGdGaXNZbU5EMXVR?oc=5",
-      "title": "ウルトラマンシリーズ60周年記念「Folklore」東京ポップアップストアが2026年12月16日(水)より開催、アーティストデザインの新作スウェット・フーディーや複製画が登場 - 円谷プロ公式サイト",
-      "summary": "ウルトラマンシリーズ60周年記念「Folklore」東京ポップアップストアが2026年12月16日(水)より開催、アーティストデザインの新作スウェット・フーディーや複製画が登場 円谷プロ公式サイト",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "m-78.jp",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "eventDate": "2026-12-16",
-      "eventEndDate": null,
-      "prefectures": [
-        "東京"
-      ],
-      "isKanto": true,
-      "titleKey": "ウルトラマンシリーズ周年記念folklore東京ポップアップストアがよりアーティストデザインの新作スウェットフーディーや複製画が登場円谷プロ公式サイト",
-      "altKey": "72e94185be1e1501",
-      "firstSeen": "2026-12-04T01:38:24.516Z",
-      "batch": "2026-12-04T01:38:24.516Z"
     },
     {
       "id": "9b6182bc79eeb48f",
@@ -298,27 +277,6 @@
       "altKey": "3a71e16dcd30437c",
       "firstSeen": "2026-11-17T08:42:57.407Z",
       "batch": "2026-11-17T08:42:57.407Z"
-    },
-    {
-      "id": "2cac68d6e80fc5aa",
-      "url": "https://m-78.jp/event/post-158311",
-      "title": "ウルトラヒーローズEXPO 2027 ニューイヤーフェスティバル IN 東京ドームシティ",
-      "summary": "本イベントでは、大迫力のライブステージを毎日上演するほか、ウルトラヒーローと記念撮影ができる「ウルトラショット」やイベント開催記念グッズから最新人気グッズを網羅した物販コーナー「ウルトラマンデパート」なども開催します。 […]",
-      "sourceId": "tsuburaya-event",
-      "sourceName": "円谷ステーション イベント",
-      "category": "official",
-      "publisherHost": null,
-      "publishedAt": "2026-09-18T00:37:13.000Z",
-      "eventDate": null,
-      "eventEndDate": null,
-      "prefectures": [
-        "東京"
-      ],
-      "isKanto": true,
-      "titleKey": "ウルトラヒーローズexpoニューイヤーフェスティバルin東京ドームシティ",
-      "altKey": "d2c6e7b749a0bfa9",
-      "firstSeen": "2026-11-16T07:33:20.020Z",
-      "batch": "2026-11-16T07:33:20.020Z"
     },
     {
       "id": "0fe99d5832512324",
@@ -572,27 +530,6 @@
       "altKey": "201b5b01072f1737",
       "firstSeen": "2026-09-26T05:44:03.841Z",
       "batch": "2026-09-26T05:44:03.841Z"
-    },
-    {
-      "id": "ee6af93c2f34e324",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HOGxoMXI5MS1lQS16eHhTLW0tOVR1eWtDZW5xcXY3MkRNcGtOX3dLeWNFTnlGbWxZSXNiMlJfVm1FVDJPRmJXSg?oc=5",
-      "title": "ウルトラヒーローズEXPO 2027 ニューイヤーフェスティバル IN 東京ドームシティ – イベント – ウルトラマン・円谷プロ公式 - m-78.jp",
-      "summary": "ウルトラヒーローズEXPO 2027 ニューイヤーフェスティバル IN 東京ドームシティ – イベント – ウルトラマン・円谷プロ公式 m-78.jp",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "m-78.jp",
-      "publishedAt": "2026-09-18T01:43:22.000Z",
-      "eventDate": null,
-      "eventEndDate": null,
-      "prefectures": [
-        "東京"
-      ],
-      "isKanto": true,
-      "titleKey": "ウルトラヒーローズexpoニューイヤーフェスティバルin東京ドームシティイベントウルトラマン円谷プロ公式mjp",
-      "altKey": "92085c9c2beced26",
-      "firstSeen": "2026-09-19T05:21:18.512Z",
-      "batch": "2026-09-19T05:21:18.512Z"
     },
     {
       "id": "fc59b8449d2261c0",
@@ -1282,25 +1219,6 @@
       "batch": "2026-11-19T08:13:22.845Z"
     },
     {
-      "id": "c784bf5dbbdaf826",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tRXZHVDZ6d1BqNF9MUUN3NzRDSWFJMFVqZXR1YXBfSWtVcXZPbHBaNTV5eHE5NXR6SW81Rk9tRU1rbDFWeUFzbk0yYW9uV1BZbDlmRkk1UQ?oc=5",
-      "title": "「mofusand TOKYO POP UP SHOP」が高崎髙島屋で12月16日から開催！ウルトラマンコラボ「Kiramekko vol.2」も並ぶ - にじめん",
-      "summary": "「mofusand TOKYO POP UP SHOP」が高崎髙島屋で12月16日から開催！ウルトラマンコラボ「Kiramekko vol.2」も並ぶ にじめん",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "nijimen.kusuguru.co.jp",
-      "publishedAt": "2026-12-09T03:18:00.000Z",
-      "eventDate": "2026-12-16",
-      "eventEndDate": null,
-      "prefectures": [],
-      "isKanto": false,
-      "titleKey": "mofusandtokyopopupshopが高崎髙島屋でからウルトラマンコラボkiramekkovolも並ぶにじめん",
-      "altKey": "ea749fca3a40281d",
-      "firstSeen": "2026-12-09T12:12:39.376Z",
-      "batch": "2026-12-09T12:12:39.376Z"
-    },
-    {
       "id": "70b5d920d5ed4430",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxYnNGT0dneFl5M2NMbmhSY05PR3V5UU9qS0tuWHgwS09qQUVGRXlVVEtPTUFYRm5nZndrSHNybEpyQnQz?oc=5",
       "title": "ウルトラマンティガ 30周年記念写真展「BEYOND THE LIGHT」全国のソニーストアで巡回開催！大阪で10月31日(土)よりスタート！写真集11月27日(金)から発売 - 円谷プロ公式サイト",
@@ -1398,6 +1316,82 @@
       "altKey": "3a83ef715de9b4c2",
       "firstSeen": "2026-08-04T05:25:13.687Z",
       "batch": "2026-08-04T05:25:13.687Z"
+    },
+    {
+      "id": "22206b7c0013b23e",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBadnE0dDQ1N3RyaV9RZGFjMmZDa3JlM1BYRllCQlZGWmUwOFV5alV3aElpaERxMEZINXVXRW41YW1RTFpfcFRKUk1Xa083V3htOTlLbW85OGd5MFI2RFE?oc=5",
+      "title": "【ポケモンGO】ウルトラネクロズマの予想種族値と最大CP・弱点 - GameWith",
+      "summary": "【ポケモンGO】ウルトラネクロズマの予想種族値と最大CP・弱点 GameWith",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "pokemongo.gamewith.jp",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "ウルトラネクロズマの予想種族値と最大cp弱点gamewith",
+      "altKey": "4fc6858c28f5ff55",
+      "firstSeen": "2026-12-17T06:48:56.108Z",
+      "batch": "2026-12-17T06:48:56.108Z"
+    },
+    {
+      "id": "2b3ed1b0f0b0ac84",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40NXQyN01MS1o2UGVuN09YRDlnbVQycXJsNzB3S0oySlJEczB6NjFrWnpteVl0ZWN2RTEwVW1NV3RIR2tmU1FxOEZKOGs4MEdxQjdKbVcwaw?oc=5",
+      "title": "HG ウルトラマン 60周年記念弾の設置場所・発売日・ラインナップ｜ガチャガチャ - キャラグー",
+      "summary": "HG ウルトラマン 60周年記念弾の設置場所・発売日・ラインナップ｜ガチャガチャ キャラグー",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "charagoo.jp",
+      "publishedAt": "2026-12-12T12:53:05.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "hgウルトラマン周年記念弾の設置場所発売日ラインナップガチャガチャキャラグー",
+      "altKey": "728a8bc09ec7bb61",
+      "firstSeen": "2026-12-17T06:48:56.108Z",
+      "batch": "2026-12-17T06:48:56.108Z"
+    },
+    {
+      "id": "d239e797c4d87f10",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XR2JJX1A4ajlGcExiLXV6UHh4eWo5VU14RURCVHFsUU4xdkJTaFlsOGFmTjc1WEtKaURBX3JJZDJpam5IcU4zbVphTWU3NDZodGc?oc=5",
+      "title": "「ウルトラマンテオ」公式、中田乃愛さん追悼 最終話まで予定通り放送へ - シネマトゥデイ",
+      "summary": "「ウルトラマンテオ」公式、中田乃愛さん追悼 最終話まで予定通り放送へ シネマトゥデイ",
+      "sourceId": "news-show",
+      "sourceName": "ニュース検索（ショー）",
+      "category": "news",
+      "publisherHost": "cinematoday.jp",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "ウルトラマンテオ公式中田乃愛さん追悼最終話まで予定通り放送へシネマトゥデイ",
+      "altKey": "18cad5280a598c60",
+      "firstSeen": "2026-12-17T06:48:56.108Z",
+      "batch": "2026-12-17T06:48:56.108Z"
+    },
+    {
+      "id": "9ce426f013665f20",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RSWdvbzhvbndTV0pib0hVd0ZuUmp0cUhQdDhRRE1hQ3NUbXpXRnVWejh3N3hUbVA2aDdEX21PM3k5RHRXZzVmMEZsLWJ5NTJzR2szM3hKbUY4Yzl2MjJreW9Obk1sZGVyOFV5VlZjcGdsMkRucmtGeDl3?oc=5",
+      "title": "なんというハイレグ…！宝多六花たちを「ウルトラ怪獣」モチーフに描き下ろした、「グリッドマン ユニバース」が衝撃デザイン 2枚目の写真・画像 - インサイド",
+      "summary": "なんというハイレグ…！宝多六花たちを「ウルトラ怪獣」モチーフに描き下ろした、「グリッドマン ユニバース」が衝撃デザイン 2枚目の写真・画像 インサイド",
+      "sourceId": "news-show",
+      "sourceName": "ニュース検索（ショー）",
+      "category": "news",
+      "publisherHost": "inside-games.jp",
+      "publishedAt": "2026-12-17T01:50:03.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "なんというハイレグ宝多六花たちをウルトラ怪獣モチーフに描き下ろしたグリッドマンユニバースが衝撃デザイン枚目の写真画像インサイド",
+      "altKey": "8799d881c7523ed8",
+      "firstSeen": "2026-12-17T06:48:56.108Z",
+      "batch": "2026-12-17T06:48:56.108Z"
     },
     {
       "id": "8b005529782ffcf1",
