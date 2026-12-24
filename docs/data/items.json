@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T06:48:08.689Z",
-  "batchId": "2026-12-23T06:48:08.689Z",
-  "newCount": 8,
+  "generatedAt": "2026-12-24T06:56:59.709Z",
+  "batchId": "2026-12-24T06:56:59.709Z",
+  "newCount": 3,
   "items": [
     {
       "id": "4b275ba953981a17",
@@ -110,27 +110,6 @@
       "batch": "2026-12-18T06:05:28.816Z"
     },
     {
-      "id": "4da4b07062ec9b08",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0zV2JLcTJvbU1NWVhJc0kxckdDbnhhYU1Wd2JxSXdxZG1XbGtndnBwMk5ubE44Slotb0FER1lCd0UtTmhv?oc=5",
-      "title": "「ULTRAMAN 60th ANNIVERSARY POP-UP STORE」ダイバーシティ東京 プラザにて2026年12月23日(水)より開催！人気の「ふわぬい」販売も実施 - 円谷プロ公式サイト",
-      "summary": "「ULTRAMAN 60th ANNIVERSARY POP-UP STORE」ダイバーシティ東京 プラザにて2026年12月23日(水)より開催！人気の「ふわぬい」販売も実施 円谷プロ公式サイト",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "m-78.jp",
-      "publishedAt": "2026-12-10T09:00:00.000Z",
-      "eventDate": "2026-12-23",
-      "eventEndDate": null,
-      "prefectures": [
-        "東京"
-      ],
-      "isKanto": true,
-      "titleKey": "ultramanthanniversarypopupstoreダイバーシティ東京プラザにてより人気のふわぬい販売も円谷プロ公式サイト",
-      "altKey": "d481ffb816416fca",
-      "firstSeen": "2026-12-10T14:58:29.956Z",
-      "batch": "2026-12-10T14:58:29.956Z"
-    },
-    {
       "id": "a5e3a231bcfe27e3",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfTGltZWNwU1JzeUhmaXdpa1l1dXh5MnVrM1NOZGhaMnFNeEszd2lKQk01a3FuMnlDTEkyeFE2MnZuZGNVSUZaMDBDMklQa2RkS2doSnVHVHF3UGdZQWk4?oc=5",
       "title": "HDリマスター版の『ULTRAMAN』は「改めて傑作」。画質も進化した“大人のウルトラマン”、特別上映イベントレポート - 千葉テレビ放送株式会社",
@@ -234,27 +213,6 @@
       "altKey": "a0fe9d582268363e",
       "firstSeen": "2026-11-23T08:28:37.634Z",
       "batch": "2026-11-23T08:28:37.634Z"
-    },
-    {
-      "id": "727a8185d12885ef",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqcDhOdzFHZWhGenA1SVktaE5ldTVlaEZJMTNFZ0NZMG9fbVBFNUY1ZFBmT0dibmU0ODdUTXF2YUFSeWhWTGZ4Wi1RdEdLd3BST084?oc=5",
-      "title": "「ウルトラジャパン 2027」東京・お台場で開催決定、日本最大級の都市型ダンスミュージックフェス - ファッションプレス",
-      "summary": "「ウルトラジャパン 2027」東京・お台場で開催決定、日本最大級の都市型ダンスミュージックフェス ファッションプレス",
-      "sourceId": "news-show",
-      "sourceName": "ニュース検索（ショー）",
-      "category": "news",
-      "publisherHost": "fashion-press.net",
-      "publishedAt": "2026-09-24T07:00:00.000Z",
-      "eventDate": null,
-      "eventEndDate": null,
-      "prefectures": [
-        "東京"
-      ],
-      "isKanto": true,
-      "titleKey": "ウルトラジャパン東京お台場で日本最大級の都市型ダンスミュージックフェスファッションプレス",
-      "altKey": "0d0f5176c7232cf3",
-      "firstSeen": "2026-11-19T08:13:22.845Z",
-      "batch": "2026-11-19T08:13:22.845Z"
     },
     {
       "id": "b59fd21b9988b62a",
@@ -610,25 +568,6 @@
       "altKey": "0f13951f6fbfada6",
       "firstSeen": "2026-08-22T02:11:06.709Z",
       "batch": "2026-08-22T02:11:06.709Z"
-    },
-    {
-      "id": "dad2c5e0c46217e9",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPVUFad3praFB2RjFmbEpVOG1GUUZhb2hVajhwdmoyM0tNWmQtQ29BSlpXZThzbHk5bk1XOFlPMER4MlU1QzJ5UWtjWGNoYTVGZ2ZTQndYNE9mOUN3bHpBT0U0bDRRZy14X0ZJc0o5TW9CMzVRRS1WZy1RNUZnVGQ0LUxYM0lKd1h6SmF2N0FDeTdONG9fbUNTWnAyenhJRFZoRVZFZmd3TmlnSUVfLXNSRkdvSTVCZXNNak04SWpMS2dIZDczWURIblBCVUM3YkxCOE0tMkZHendEbFZOWmltWjdVUUp1T2tHd05nSkFwTXZjUWhfd0dmZEdGdHZvYmZpYzM5eXhjNEFyWE5TY0Z0X3lmZHBVRks1UWVyY3EtWFAyQk1hVEoxaHhIQXo2c0lMTVM4Rm1jby0xRG9hNlJsaGZGREZnWkdtRVBsWmJ3?oc=5",
-      "title": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) - まざっせプラザ",
-      "summary": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) まざっせプラザ",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "mazasse.com",
-      "publishedAt": "2026-07-18T08:30:09.000Z",
-      "eventDate": "2027-07-17",
-      "eventEndDate": "2028-11-30",
-      "prefectures": [],
-      "isKanto": false,
-      "titleKey": "大冒険ウルトラマンarスタンプラリーinふくしま◆まざっせプラザ",
-      "altKey": "984a6ff32dd00c57",
-      "firstSeen": "2026-08-21T02:20:08.074Z",
-      "batch": "2026-08-21T02:20:08.074Z"
     },
     {
       "id": "4da6f38532b3948c",
@@ -1220,25 +1159,6 @@
       "batch": "2026-11-21T07:54:28.916Z"
     },
     {
-      "id": "8a5975b4130188f1",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5yY3J5R2F0bnY5M2NvRHhSQTl1by0yR0t6QUh1eG9tY2l6d04xY0FnVWRLUm0zS3lyWmZ2dm1WMFpGMEJx?oc=5",
-      "title": "メリーチョコレート「ウルトラマン缶」「ダダ缶」バレンタイン向けに2026年12月23日(水)より予約開始！ - 円谷プロ公式サイト",
-      "summary": "メリーチョコレート「ウルトラマン缶」「ダダ缶」バレンタイン向けに2026年12月23日(水)より予約開始！ 円谷プロ公式サイト",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "m-78.jp",
-      "publishedAt": "2026-11-25T01:00:00.000Z",
-      "eventDate": "2026-12-23",
-      "eventEndDate": null,
-      "prefectures": [],
-      "isKanto": false,
-      "titleKey": "メリーチョコレートウルトラマン缶ダダ缶バレンタイン向けにより予約開始円谷プロ公式サイト",
-      "altKey": "03b4c63859fb49d1",
-      "firstSeen": "2026-11-25T09:25:32.010Z",
-      "batch": "2026-11-25T09:25:32.010Z"
-    },
-    {
       "id": "70b5d920d5ed4430",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxYnNGT0dneFl5M2NMbmhSY05PR3V5UU9qS0tuWHgwS09qQUVGRXlVVEtPTUFYRm5nZndrSHNybEpyQnQz?oc=5",
       "title": "ウルトラマンティガ 30周年記念写真展「BEYOND THE LIGHT」全国のソニーストアで巡回開催！大阪で10月31日(土)よりスタート！写真集11月27日(金)から発売 - 円谷プロ公式サイト",
@@ -1298,6 +1218,25 @@
       "batch": "2026-08-27T10:48:21.180Z"
     },
     {
+      "id": "dad2c5e0c46217e9",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPVUFad3praFB2RjFmbEpVOG1GUUZhb2hVajhwdmoyM0tNWmQtQ29BSlpXZThzbHk5bk1XOFlPMER4MlU1QzJ5UWtjWGNoYTVGZ2ZTQndYNE9mOUN3bHpBT0U0bDRRZy14X0ZJc0o5TW9CMzVRRS1WZy1RNUZnVGQ0LUxYM0lKd1h6SmF2N0FDeTdONG9fbUNTWnAyenhJRFZoRVZFZmd3TmlnSUVfLXNSRkdvSTVCZXNNak04SWpMS2dIZDczWURIblBCVUM3YkxCOE0tMkZHendEbFZOWmltWjdVUUp1T2tHd05nSkFwTXZjUWhfd0dmZEdGdHZvYmZpYzM5eXhjNEFyWE5TY0Z0X3lmZHBVRks1UWVyY3EtWFAyQk1hVEoxaHhIQXo2c0lMTVM4Rm1jby0xRG9hNlJsaGZGREZnWkdtRVBsWmJ3?oc=5",
+      "title": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) - まざっせプラザ",
+      "summary": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) まざっせプラザ",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "mazasse.com",
+      "publishedAt": "2026-07-18T08:30:09.000Z",
+      "eventDate": "2026-07-17",
+      "eventEndDate": "2027-11-30",
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "大冒険ウルトラマンarスタンプラリーinふくしま◆まざっせプラザ",
+      "altKey": "984a6ff32dd00c57",
+      "firstSeen": "2026-08-21T02:20:08.074Z",
+      "batch": "2026-08-21T02:20:08.074Z"
+    },
+    {
       "id": "0783679649f3cbd2",
       "url": "https://imagination.m-78.jp/contents/Yomi_01805",
       "title": "【チケット情報】「ULTRAMAN EXHIBITION」北九州会場 で2026年7月10日(金)より開催！チケット4月15日(水)10時より販売開始",
@@ -1336,6 +1275,63 @@
       "altKey": "3a83ef715de9b4c2",
       "firstSeen": "2026-08-04T05:25:13.687Z",
       "batch": "2026-08-04T05:25:13.687Z"
+    },
+    {
+      "id": "68b21d5e52e45e57",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbEw3aEhBOTBhMFZzNW5kSFlvai1HQ00xM3B4XzZFdWYwWFI5NF9UUWVFRFlyWDFhUlpYeU1Uak02V2E0WnpqQnFjLW9rNGpsSUUtbEhiRmNQNW9QdWQydEhJUnRJTVhQa21WZ0RPYVZ4bDc5cm54TVZSaDhjTC02U3hveGFEd3dWcGFPTVlB?oc=5",
+      "title": "ウルトラマン、キン肉マンと共闘の読切漫画掲載 ゼットンは初グラビア披露『週刊プレイボーイ』 - AGARA 紀伊民報",
+      "summary": "ウルトラマン、キン肉マンと共闘の読切漫画掲載 ゼットンは初グラビア披露『週刊プレイボーイ』 AGARA 紀伊民報",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "agara.co.jp",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "ウルトラマンキン肉マンと共闘の読切漫画掲載ゼットンは初グラビア披露週刊プレイボーイagara紀伊民報",
+      "altKey": "b270d143d07f5cc4",
+      "firstSeen": "2026-12-24T06:56:59.709Z",
+      "batch": "2026-12-24T06:56:59.709Z"
+    },
+    {
+      "id": "848018b00047d3c8",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9udWVUTjBJa2hBb21SY2Q4NGIyT0x0Uy02VDRTcUN6aEFBQzE1TENpM3pnb1RyQVlxV192RkFLYUcwU1FP?oc=5",
+      "title": "ウルトラマンシリーズ60周年記念ウォールアートシリーズ「TSUBURAYA ART COLLECTION」を「ツブラヤストアONLINE」で予約受付開始 - 円谷プロ公式サイト",
+      "summary": "ウルトラマンシリーズ60周年記念ウォールアートシリーズ「TSUBURAYA ART COLLECTION」を「ツブラヤストアONLINE」で予約受付開始 円谷プロ公式サイト",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "m-78.jp",
+      "publishedAt": "2026-12-24T03:00:00.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "ウルトラマンシリーズ周年記念ウォールアートシリーズtsuburayaartcollectionをツブラヤストアonlineで予約受付開始円谷プロ公式サイト",
+      "altKey": "400507c161e44a40",
+      "firstSeen": "2026-12-24T06:56:59.709Z",
+      "batch": "2026-12-24T06:56:59.709Z"
+    },
+    {
+      "id": "b7c24547c5a537cb",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lVzhGdVo3UHZLbjVIUmR5NFVmSHFkSUpVQUMzWmVqbDNtTU9Uc0pfWDFKZE5LRzBBODBkNDEyRTZkeXhkREFyc3pfaG8xRDhOWTZHdnVNSm9aandKVmxEWVNB?oc=5",
+      "title": "「ウルトラマンティガ」の配信はどこで見れる？全52話を見放題で楽しめるサブスクを紹介 - アニメ！アニメ！",
+      "summary": "「ウルトラマンティガ」の配信はどこで見れる？全52話を見放題で楽しめるサブスクを紹介 アニメ！アニメ！",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "animeanime.jp",
+      "publishedAt": "2026-12-23T10:51:07.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "ウルトラマンティガの配信はどこで見れる全話を見放題で楽しめるサブスクを紹介アニメアニメ",
+      "altKey": "313cb16ef422f487",
+      "firstSeen": "2026-12-24T06:56:59.709Z",
+      "batch": "2026-12-24T06:56:59.709Z"
     },
     {
       "id": "d192cee9c9d41141",
