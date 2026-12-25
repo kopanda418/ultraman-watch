@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T06:56:59.709Z",
-  "batchId": "2026-12-24T06:56:59.709Z",
-  "newCount": 3,
+  "generatedAt": "2026-12-25T07:16:13.083Z",
+  "batchId": "2026-12-25T07:16:13.083Z",
+  "newCount": 5,
   "items": [
     {
       "id": "4b275ba953981a17",
@@ -108,6 +108,27 @@
       "altKey": "657130206350b86a",
       "firstSeen": "2026-12-18T06:05:28.816Z",
       "batch": "2026-12-18T06:05:28.816Z"
+    },
+    {
+      "id": "9e84d4ea39f94b0a",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE55RS1RZTkyZ3o0VURJRjFaZ29LekVJSjF3RFJFbks0SHlPcjZUMG1LdkZwMWNqbkpZbkF0MHRsM1daSlcw?oc=5",
+      "title": "ついに開幕「ウルトラヒーローズEXPO 2027 ニューイヤーフェスティバル IN 東京ドームシティ」関連アイテムをツブラヤストアでも販売開始！ - 円谷プロ公式サイト",
+      "summary": "ついに開幕「ウルトラヒーローズEXPO 2027 ニューイヤーフェスティバル IN 東京ドームシティ」関連アイテムをツブラヤストアでも販売開始！ 円谷プロ公式サイト",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "m-78.jp",
+      "publishedAt": "2026-12-25T01:00:00.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [
+        "東京"
+      ],
+      "isKanto": true,
+      "titleKey": "ついに開幕ウルトラヒーローズexpoニューイヤーフェスティバルin東京ドームシティ関連アイテムをツブラヤストアでも販売開始円谷プロ公式サイト",
+      "altKey": "dfbb3d703df390fe",
+      "firstSeen": "2026-12-25T07:16:13.083Z",
+      "batch": "2026-12-25T07:16:13.083Z"
     },
     {
       "id": "a5e3a231bcfe27e3",
@@ -511,27 +532,6 @@
       "batch": "2026-09-29T06:27:14.348Z"
     },
     {
-      "id": "e97fe5c549b5ffae",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UNXBQejU0SlhEMG9NQWI1YldXVDN4VnRaWFNuUy13N3Noa1l3dVZpOTQ3eXJNVmRVbUh0MC1uV0wtZ2pObF9PTGtscw?oc=5",
-      "title": "東京製版 スタンプ兼アクリルスタンド「アクリルスタンディ ウルトラマンシリーズ」を発売 - プリント&プロモーション",
-      "summary": "東京製版 スタンプ兼アクリルスタンド「アクリルスタンディ ウルトラマンシリーズ」を発売 プリント&プロモーション",
-      "sourceId": "news-sale",
-      "sourceName": "ニュース検索（特売・セール）",
-      "category": "sale",
-      "publisherHost": "p-prom.com",
-      "publishedAt": "2026-09-25T12:15:31.000Z",
-      "eventDate": null,
-      "eventEndDate": null,
-      "prefectures": [
-        "東京"
-      ],
-      "isKanto": true,
-      "titleKey": "東京製版スタンプ兼アクリルスタンドアクリルスタンディウルトラマンシリーズを発売プリント&プロモーション",
-      "altKey": "201b5b01072f1737",
-      "firstSeen": "2026-09-26T05:44:03.841Z",
-      "batch": "2026-09-26T05:44:03.841Z"
-    },
-    {
       "id": "54596ca88ed13266",
       "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPMzNESmJRbW43LXY5VllzS1dCZ2pzcmJZSDhrZGJzUVVHd0haLUdOUlBZdmNnREczN1ROb01qXzR0Qk9FOEZqcko4MnR6d3ByTWtsZ2dxRXVmM25GWUdKNEQ2Z3hsTzBWbHEzc3E3aTBPSXFfeExvQ0tqdHhIdlM4WHZRV0V2aEw2Y3Y3anM2eXV4NWtRMEJjRjZKdVJwMEI3MlZaMDRPb090azE0M2hISVozSF9VeEF2ZG9TLUV1WTdTZ1BvU3hwam1VclZXV2pNdjZ6akdRa2tvWnRFNTRGQV9NT3RJRm9WV2xxZGJWcTRZYmNNM21scmxremk1ZGw4enl2eG9PSlotREtMNE9aUjFERC04bFZHSnk2MTlDdmk5THFhVllxSi13b0I1RjFPblRxUjh1aENhQ2hveERJdDhFQ3NMOURETFl1MjdR?oc=5",
       "title": "大冒険！ウルトラマンARスタンプラリーinふくしま2026◆7月17日(金)～11月30日(月) - mazasse.com",
@@ -904,6 +904,25 @@
       "batch": "2026-12-12T15:14:43.321Z"
     },
     {
+      "id": "eaa713c442034041",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE45dk0xTjZpN2NqeHU2a3dGVkNjQ21ZbGJqNm94U2dNQ3pZb2x2czZZMTlDRzIwU2hzOWhMeHZ3SGxWcEpJ?oc=5",
+      "title": "HDリマスター版『ウルトラマンマックス』TOKYO MXで地上波初放送！2027年1月19日(火)より毎週18時30分～、TVer見逃し配信も実施 - 円谷プロ公式サイト",
+      "summary": "HDリマスター版『ウルトラマンマックス』TOKYO MXで地上波初放送！2027年1月19日(火)より毎週18時30分～、TVer見逃し配信も実施 円谷プロ公式サイト",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "m-78.jp",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "eventDate": "2027-01-19",
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "hdリマスター版ウルトラマンマックスtokyomxで地上波初放送より毎週時分tver見逃し配信も円谷プロ公式サイト",
+      "altKey": "9a8a51592614e41c",
+      "firstSeen": "2026-12-25T07:16:13.083Z",
+      "batch": "2026-12-25T07:16:13.083Z"
+    },
+    {
       "id": "6ef6de75c8be9dba",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCaGQzd1RBMWlpbUQ2MlhyOTJtcnI5cmJzTHQ5MExVODJXM3g0Y3RvX1ZodUVqX2ZCZFlrdGdLZjNvNjY3anpGZ2RtRngyV29HcHBMd1hDRjJKX0ZnUkpIQXNSWlJOekFzczVNVFdSQjF3dw?oc=5",
       "title": "「ウルトラマン カードゲーム」ブースターパック第10弾「進め銀河の果てまでも」2027年1月15日(金)発売決定 - インサイド",
@@ -1117,48 +1136,6 @@
       "batch": "2026-11-26T09:03:23.733Z"
     },
     {
-      "id": "96f45b7891fbbe85",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wMUVZaDBVWWx0dmlYYTlrenRmSEZ0MWNuRGNaOTZ0QURrb2gyLXlQbW1STHlncllzYlYzOHdQSVFITzBr?oc=5",
-      "title": "「ウルトラヒーローズキャラバン 平成climax」(愛知) 2026年12月24日(木)より開催！グッズ・チェキ撮影会の詳細を公開 - 円谷プロ公式サイト",
-      "summary": "「ウルトラヒーローズキャラバン 平成climax」(愛知) 2026年12月24日(木)より開催！グッズ・チェキ撮影会の詳細を公開 円谷プロ公式サイト",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "m-78.jp",
-      "publishedAt": "2026-12-03T06:00:00.000Z",
-      "eventDate": "2026-12-24",
-      "eventEndDate": null,
-      "prefectures": [
-        "愛知"
-      ],
-      "isKanto": false,
-      "titleKey": "ウルトラヒーローズキャラバン平成climaxよりグッズチェキ撮影会の詳細を円谷プロ公式サイト",
-      "altKey": "0edcfd64e01ea4c2",
-      "firstSeen": "2026-12-04T01:38:24.516Z",
-      "batch": "2026-12-04T01:38:24.516Z"
-    },
-    {
-      "id": "9c7230c26c29433b",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYWQxcEcxV1NNc1RzaWVLeVpMdVBKSFNmNDRaZHRqMkhiYVpKNDhKQkhNRnVnSVluaVNPdGtONUVNLWVpaGV2anBjMVJkSndZX3poQnpDSDVkaTIxVmZYQnJpaFFxYi1BUzdhYkkwMjBzYzBlRWR5cXdqUzhIUmUyOWN6cjlPeGk0ei15UkxwZVY1X2ZfVDNkLXBVWkFYZFVUOVNweGV3?oc=5",
-      "title": "ウルトラマン 平成climax in 愛知 12月24日より開催! - コラボカフェ",
-      "summary": "ウルトラマン 平成climax in 愛知 12月24日より開催! コラボカフェ",
-      "sourceId": "news-sale",
-      "sourceName": "ニュース検索（特売・セール）",
-      "category": "sale",
-      "publisherHost": "collabo-cafe.com",
-      "publishedAt": "2026-11-20T07:00:20.000Z",
-      "eventDate": "2026-12-24",
-      "eventEndDate": null,
-      "prefectures": [
-        "愛知"
-      ],
-      "isKanto": false,
-      "titleKey": "ウルトラマン平成climaxin愛知よりコラボカフェ",
-      "altKey": "30721e24a26b5c71",
-      "firstSeen": "2026-11-21T07:54:28.916Z",
-      "batch": "2026-11-21T07:54:28.916Z"
-    },
-    {
       "id": "70b5d920d5ed4430",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxYnNGT0dneFl5M2NMbmhSY05PR3V5UU9qS0tuWHgwS09qQUVGRXlVVEtPTUFYRm5nZndrSHNybEpyQnQz?oc=5",
       "title": "ウルトラマンティガ 30周年記念写真展「BEYOND THE LIGHT」全国のソニーストアで巡回開催！大阪で10月31日(土)よりスタート！写真集11月27日(金)から発売 - 円谷プロ公式サイト",
@@ -1275,6 +1252,63 @@
       "altKey": "3a83ef715de9b4c2",
       "firstSeen": "2026-08-04T05:25:13.687Z",
       "batch": "2026-08-04T05:25:13.687Z"
+    },
+    {
+      "id": "76712c4533760964",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE95c2ZrQTlKQUVDVlRFVFczdmkxWEJ1VFVnbzlGVDYwSDJTcXRmWTNBQlM3b0ZYWVNoZ2Vuc3duRmtzLW02?oc=5",
+      "title": "【ウルトラマン基金】2026年度募金活動のご報告、「アスカ・ムサシ・大地からの応援メッセージ」動画公開 - 円谷プロ公式サイト",
+      "summary": "【ウルトラマン基金】2026年度募金活動のご報告、「アスカ・ムサシ・大地からの応援メッセージ」動画公開 円谷プロ公式サイト",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "m-78.jp",
+      "publishedAt": "2026-12-25T07:00:00.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "度募金活動のご報告アスカムサシ大地からの応援メッセージ動画円谷プロ公式サイト",
+      "altKey": "e80273ffb0a54b5e",
+      "firstSeen": "2026-12-25T07:16:13.083Z",
+      "batch": "2026-12-25T07:16:13.083Z"
+    },
+    {
+      "id": "79cc37746d13e0d1",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSU2xDSXdpM0NJWmlaT2hLZFo1amN5QjdpNEptdmUzQWtPSHhzTzl2TjdseFAycnRCWHBobkFQcFhtOXZoMzA0VEFrZ2Z6VW9JajJ4cmxqdjVJRHR0U3ZBWHQwSE5VLURVN0NvdldmRTE?oc=5",
+      "title": "『ウルトラマンガイア』主要キャストの現在！出演者たちの今 - www.abvmucet25.co.in",
+      "summary": "『ウルトラマンガイア』主要キャストの現在！出演者たちの今 www.abvmucet25.co.in",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "abvmucet25.co.in",
+      "publishedAt": "2026-12-20T21:11:48.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "ウルトラマンガイア主要キャストの現在出演者たちの今wwwabvmucetcoin",
+      "altKey": "baeaa2cf8c2cb199",
+      "firstSeen": "2026-12-25T07:16:13.083Z",
+      "batch": "2026-12-25T07:16:13.083Z"
+    },
+    {
+      "id": "81a71da66c7fce87",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBXa3VkTjZGQm9VRzhSWjktWjBMcTBJekEyZ2JqN2ROaENNVnhiNzNkaGwwbG92WExyaXhtVGgxREtrcmgz?oc=5",
+      "title": "「大怪獣シリーズ 帰ってきたウルトラマン TSUBURAYA限定カラー」ツブラヤストアONLINEで予約受付開始 - 円谷プロ公式サイト",
+      "summary": "「大怪獣シリーズ 帰ってきたウルトラマン TSUBURAYA限定カラー」ツブラヤストアONLINEで予約受付開始 円谷プロ公式サイト",
+      "sourceId": "news-show",
+      "sourceName": "ニュース検索（ショー）",
+      "category": "news",
+      "publisherHost": "m-78.jp",
+      "publishedAt": "2026-12-25T02:00:00.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "大怪獣シリーズ帰ってきたウルトラマンtsuburaya限定カラーツブラヤストアonlineで予約受付開始円谷プロ公式サイト",
+      "altKey": "fd250ddd0234528d",
+      "firstSeen": "2026-12-25T07:16:13.083Z",
+      "batch": "2026-12-25T07:16:13.083Z"
     },
     {
       "id": "68b21d5e52e45e57",
@@ -5726,48 +5760,6 @@
       "altKey": "b7faa690a4526516",
       "firstSeen": "2026-11-14T07:15:00.619Z",
       "batch": "2026-11-14T07:15:00.619Z"
-    },
-    {
-      "id": "a0c65001591cafcf",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EQXlQcEhzMzZlT3c5WjY4OFZ6NWtRM1duRnM1VVlCM1N4V1V4eW94Z1ljcEM1RFlxdUN6ZVVPWXBpa2d2ZWdac2xSQ3Zfc3FURXE0OEd0VmNhOE5UNGJTcWZHbGVLV1dwZnc?oc=5",
-      "title": "★イベント情報★光は君の中にある！放送開始30周年を迎える新たなウルトラマンシリーズの扉を開いた『ウルトラマンティガ』ミニPOP UP STOREが三重県、アピタ松阪三雲店で開催決定！ - PR TIMES",
-      "summary": "★イベント情報★光は君の中にある！放送開始30周年を迎える新たなウルトラマンシリーズの扉を開いた『ウルトラマンティガ』ミニPOP UP STOREが三重県、アピタ松阪三雲店で開催決定！ PR TIMES",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "prtimes.jp",
-      "publishedAt": "2026-11-13T03:00:01.000Z",
-      "eventDate": null,
-      "eventEndDate": null,
-      "prefectures": [
-        "三重"
-      ],
-      "isKanto": false,
-      "titleKey": "★イベント★光は君の中にある放送開始周年を迎える新たなウルトラマンシリーズの扉を開いたウルトラマンティガミニpopupstoreが三重県アピタ松阪三雲店でprtimes",
-      "altKey": "687cb411066a62f4",
-      "firstSeen": "2026-11-13T07:30:28.012Z",
-      "batch": "2026-11-13T07:30:28.012Z"
-    },
-    {
-      "id": "73ebc5d373e8fabd",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yTFR5MHRrd2NhY0x1ZUx5bXY1OXRnUUdhU0didV81MERacGswUFoweUFwMzE3TTA4MEsxbFNiM0ppMm5jamdtelpnZ2JwT2dNb0xqWEZ0REZYV1NPLVJoNDBDdDJVSjBwZDdDZmNabUFqNm_SAXhBVV95cUxNZUlWUEFaT3FMaFFUMS1JM1dRRFJXc3FkQ1dOZERmVzFLdXh3azd0SWJCaFJKcFUxRXdvODNvZGgwUXNFb1hpS1VlSE5jV3A5WDM5NmNJOHFJXzZvYWdrczVwLS1OVy1PenJmeEYwZnczNk4yY1kzTkE?oc=5",
-      "title": "八代にウルトラマン俳優集合「来てくれてありがとう」熊本の小学校でヒーローショー開催 - Infoseek",
-      "summary": "八代にウルトラマン俳優集合「来てくれてありがとう」熊本の小学校でヒーローショー開催 Infoseek",
-      "sourceId": "news-show",
-      "sourceName": "ニュース検索（ショー）",
-      "category": "news",
-      "publisherHost": "news.infoseek.co.jp",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
-      "eventDate": null,
-      "eventEndDate": null,
-      "prefectures": [
-        "熊本"
-      ],
-      "isKanto": false,
-      "titleKey": "八代にウルトラマン俳優集合来てくれてありがとう熊本の小学校でヒーローショーinfoseek",
-      "altKey": "07a484ef183eb873",
-      "firstSeen": "2026-11-13T07:30:28.012Z",
-      "batch": "2026-11-13T07:30:28.012Z"
     },
     {
       "id": "70c31fccb51d6843",
