@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T06:57:49.478Z",
-  "batchId": "2026-12-26T06:57:49.478Z",
-  "newCount": 18,
+  "generatedAt": "2026-12-27T06:46:34.783Z",
+  "batchId": "2026-12-27T06:46:34.783Z",
+  "newCount": 3,
   "items": [
     {
       "id": "4b275ba953981a17",
@@ -382,27 +382,6 @@
       "altKey": "ba778b680a9b6620",
       "firstSeen": "2026-10-11T06:40:38.398Z",
       "batch": "2026-10-11T06:40:38.398Z"
-    },
-    {
-      "id": "0b3db67e104c870c",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wb0E0T3FYZzFRZDNDSVFUTmZ0R29RbVJubU1XS3JpNmRKT2s0dmdEUmhYbW5hcy1Valp0NnVyYVVDY0EzcERyYXlkSlRRN01EbWc?oc=5",
-      "title": "ULTRAMAN EXHIBITION -ウルトラマンシリーズ60周年展- in 横浜赤レンガ倉庫｜レッツエンジョイ東京 - レッツエンジョイ東京",
-      "summary": "ULTRAMAN EXHIBITION -ウルトラマンシリーズ60周年展- in 横浜赤レンガ倉庫｜レッツエンジョイ東京 レッツエンジョイ東京",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "enjoytokyo.jp",
-      "publishedAt": "2026-09-27T07:00:00.000Z",
-      "eventDate": null,
-      "eventEndDate": null,
-      "prefectures": [
-        "東京"
-      ],
-      "isKanto": true,
-      "titleKey": "ultramanexhibitionウルトラマンシリーズ周年展in横浜赤レンガ倉庫レッツエンジョイ東京レッツエンジョイ東京",
-      "altKey": "fb12bd6e7f2b0ae5",
-      "firstSeen": "2026-10-10T06:34:44.365Z",
-      "batch": "2026-10-10T06:34:44.365Z"
     },
     {
       "id": "f619e47fcde53dcc",
@@ -1093,27 +1072,6 @@
       "batch": "2026-12-26T06:57:49.478Z"
     },
     {
-      "id": "133dd0f1f991d4b7",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14QVQwSHl6ZC1xV081MV95Q3AxaGpaV3BzN2g5S1l0WFAyeEJuU1JIa1JFZkd3d0g5TVk4cVRhc1NRMnVweUp0SmUxbzcxYjJjejNWRmV3?oc=5",
-      "title": "今年の年末は沖縄へ！『ウルトラマン』シリーズの聖地･沖縄で出演俳優･青柳尊哉登場の特別ツアーが12月26日～28日に開催、「観光+学び+交流」 大充実の2泊3日 - ウォーカープラス",
-      "summary": "今年の年末は沖縄へ！『ウルトラマン』シリーズの聖地･沖縄で出演俳優･青柳尊哉登場の特別ツアーが12月26日～28日に開催、「観光+学び+交流」 大充実の2泊3日 ウォーカープラス",
-      "sourceId": "news-event",
-      "sourceName": "ニュース検索（イベント）",
-      "category": "news",
-      "publisherHost": "walkerplus.com",
-      "publishedAt": "2026-08-04T07:50:57.000Z",
-      "eventDate": "2026-12-26",
-      "eventEndDate": null,
-      "prefectures": [
-        "沖縄"
-      ],
-      "isKanto": false,
-      "titleKey": "今年の年末は沖縄へウルトラマンシリーズの聖地沖縄で出演俳優青柳尊哉登場の特別ツアーがに観光+学び+交流大充実の泊ウォーカープラス",
-      "altKey": "8ed9f03402c39f8d",
-      "firstSeen": "2026-08-06T05:32:35.562Z",
-      "batch": "2026-08-06T05:32:35.562Z"
-    },
-    {
       "id": "70b5d920d5ed4430",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxYnNGT0dneFl5M2NMbmhSY05PR3V5UU9qS0tuWHgwS09qQUVGRXlVVEtPTUFYRm5nZndrSHNybEpyQnQz?oc=5",
       "title": "ウルトラマンティガ 30周年記念写真展「BEYOND THE LIGHT」全国のソニーストアで巡回開催！大阪で10月31日(土)よりスタート！写真集11月27日(金)から発売 - 円谷プロ公式サイト",
@@ -1230,6 +1188,63 @@
       "altKey": "3a83ef715de9b4c2",
       "firstSeen": "2026-08-04T05:25:13.687Z",
       "batch": "2026-08-04T05:25:13.687Z"
+    },
+    {
+      "id": "364fa370dfdb7ea5",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5JalA4Q1gtSUQ2SElFUHk4anIycnVCNHo1OFlmSWJyQzNkeHdKYlVFMVJzTTRmN2V4aV9XaVpZSDhCbEJE?oc=5",
+      "title": "書籍発売「円谷三大特撮ヒーロー秘蔵写真集 ミラーマン＋ジャンボーグA＋ファイヤーマン」 – ウルトラマン・円谷プロ公式 - 円谷プロ公式サイト",
+      "summary": "書籍発売「円谷三大特撮ヒーロー秘蔵写真集 ミラーマン＋ジャンボーグA＋ファイヤーマン」 – ウルトラマン・円谷プロ公式 円谷プロ公式サイト",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "m-78.jp",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "書籍発売円谷三大特撮ヒーロー秘蔵写真集ミラーマン+ジャンボーグa+ファイヤーマンウルトラマン円谷プロ公式円谷プロ公式サイト",
+      "altKey": "99d7edf84264b7a0",
+      "firstSeen": "2026-12-27T06:46:34.783Z",
+      "batch": "2026-12-27T06:46:34.783Z"
+    },
+    {
+      "id": "1658be34a453368e",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jc2RId2tyVG5NM01QMEg1SFlSd2RoYkJ1Y3QxOWduOTdxTDZyM0J1Y3RCenNQZ2FFbFU1SzlYU3Vyb2VvVHJUSDZnSQ?oc=5",
+      "title": "U-NEXTと円谷プロが包括的提携、ウルトラマン60周年に150タイトル以上を配信「特撮」ジャンル新設 - オタク総研",
+      "summary": "U-NEXTと円谷プロが包括的提携、ウルトラマン60周年に150タイトル以上を配信「特撮」ジャンル新設 オタク総研",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "0115765.com",
+      "publishedAt": "2026-12-26T10:15:16.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "unextと円谷プロが包括的提携ウルトラマン周年にタイトル以上を配信特撮ジャンル新設オタク総研",
+      "altKey": "6d3fad0d7e39bde2",
+      "firstSeen": "2026-12-27T06:46:34.783Z",
+      "batch": "2026-12-27T06:46:34.783Z"
+    },
+    {
+      "id": "c9fdf61a6a9bf1e2",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUSlNhbHpTTmgzUTdMQ0dvRFZ4RURJaVd0cHNKOTlQNTVhTHRwcGFQeWxjYzlmS3VtVVZ0S3dVY2k1TG9JQVk2cmhONW9qSUM2ampGaVpNNlcxT1IxLXBOR3dOLTVrV1BGUzNvNQ?oc=5",
+      "title": "『U-NEXT』で『ウルトラマンシリーズ』など円谷プロ作品が計150タイトル以上配信へ。2027年1月上旬に「特撮」ジャンル新設 - AppBank",
+      "summary": "『U-NEXT』で『ウルトラマンシリーズ』など円谷プロ作品が計150タイトル以上配信へ。2027年1月上旬に「特撮」ジャンル新設 AppBank",
+      "sourceId": "news-event",
+      "sourceName": "ニュース検索（イベント）",
+      "category": "news",
+      "publisherHost": "appbank.net",
+      "publishedAt": "2026-12-26T12:50:00.000Z",
+      "eventDate": null,
+      "eventEndDate": null,
+      "prefectures": [],
+      "isKanto": false,
+      "titleKey": "unextでウルトラマンシリーズなど円谷プロ作品が計タイトル以上配信へ上旬に特撮ジャンル新設appbank",
+      "altKey": "c57b4e837476abb2",
+      "firstSeen": "2026-12-27T06:46:34.783Z",
+      "batch": "2026-12-27T06:46:34.783Z"
     },
     {
       "id": "243ea76499bc4be5",
@@ -5736,25 +5751,6 @@
       "isKanto": false,
       "titleKey": "ウルトラマン周年記念内山まもるザウルトラマンtシャツやmanhattanportageコラボバッグ登場auwebポータル",
       "altKey": "f0d273275e2abdb0",
-      "firstSeen": "2026-11-17T08:42:57.407Z",
-      "batch": "2026-11-17T08:42:57.407Z"
-    },
-    {
-      "id": "f80831e1ce75308f",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxUWlsTUpBcTlqNVJ6cThDYnVhSncxRklGbHl3Q3p4N0VyQTl1Mk5UOXFWS3AyVmhidWlEMmxYZ0t3dG1mZmJ4aTV2dzNxeFJkSDljU0FZWXBqcnMyZFBhNzI1VTl0RWM1UERBYzRvdTBYRkx6cGZ1dnR3?oc=5",
-      "title": "怪獣ぽんちょを被った「ウルトラマン」めじるしアクセサリーが可愛い！縫物感を再現したゴモラやバルタン星人など全6種 5枚目の写真・画像 - インサイド",
-      "summary": "怪獣ぽんちょを被った「ウルトラマン」めじるしアクセサリーが可愛い！縫物感を再現したゴモラやバルタン星人など全6種 5枚目の写真・画像 インサイド",
-      "sourceId": "news-sale",
-      "sourceName": "ニュース検索（特売・セール）",
-      "category": "sale",
-      "publisherHost": "inside-games.jp",
-      "publishedAt": "2026-11-12T07:15:03.000Z",
-      "eventDate": null,
-      "eventEndDate": null,
-      "prefectures": [],
-      "isKanto": false,
-      "titleKey": "怪獣ぽんちょを被ったウルトラマンめじるしアクセサリーが可愛い縫物感を再現したゴモラやバルタン星人など全種枚目の写真画像インサイド",
-      "altKey": "3156a79e0fea1cc4",
       "firstSeen": "2026-11-17T08:42:57.407Z",
       "batch": "2026-11-17T08:42:57.407Z"
     },
